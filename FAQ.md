@@ -10,6 +10,6 @@ A:Yes is possible! you just have to open an issue [here](https://github.com/ENDE
 
 Q:How i update my submitted package?
 
-A:simple! upen an issue allways [here](https://github.com/ENDERZOMBI102/ucpDatabase/issues) using the "Submit Update" template. (useless if you're using github)
+A:simple! open an issue always [here](https://github.com/ENDERZOMBI102/ucpDatabase/issues) using the "Submit Update" template. (useless if you're using github)
 
 Q:
