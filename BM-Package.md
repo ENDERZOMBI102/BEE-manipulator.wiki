@@ -1,5 +1,3 @@
-##BM Package
-
 The Bee Manipulator Package (.bmp) is a special type of package, it can be used to add fuctions to BEE Manipulator, add images to the BEE splash screen or modify something in portal 2.
 
 ##Functions:
