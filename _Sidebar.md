@@ -1,10 +1,10 @@
 * [[Home]]
 * Features
-    * [[BEE2.4 Manager]]
+    * [[BEE2.4 manager]]
     * [[ucpDatabase]]
-    * [[Portal 2 Fixer]]
 * Plugins
     * [[Plugins docs]]
+    * [[Plugin list]]
 * Useful Information
     * [[FAQ]]
     * [[Developers and Contributors]]
