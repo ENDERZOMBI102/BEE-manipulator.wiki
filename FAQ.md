@@ -10,7 +10,7 @@ A:Yes is possible! you just have to open an issue [here](https://github.com/ENDE
 
 Q:How i update my submitted package?
 
-A:simple! open an issue always [here](https://github.com/ENDERZOMBI102/ucpDatabase/issues) using the "Submit Update" template. (useless if you're using github)
+A:if you're using github to host your package there's no need to submit one, cause BM has a good github integration, if you're not using github, open an issue always [here](https://github.com/ENDERZOMBI102/ucpDatabase/issues) using the "Submit Update" template.
 
 Q:what is a bm package?
 
