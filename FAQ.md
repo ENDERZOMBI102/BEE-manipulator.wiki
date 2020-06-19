@@ -18,5 +18,5 @@ A: It's a custom type of package, you can use those to personalize the bee start
 
 Q: why this app exists?
 
-A: Becaise two reasons: 1) i wanted to make it 2) manage packages is sometimes a pain
+A: Because two reasons: 1) i wanted to make it 2) manage packages is sometimes a pain
 
