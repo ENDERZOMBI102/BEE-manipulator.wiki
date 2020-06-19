@@ -1,6 +1,6 @@
 Q&A time!
 
-in this page are present  a bunch of the questions there are repeated frequently
+in this page are present  a bunch of the questions there are repeated frequently (not really)
 
 .
 
@@ -15,4 +15,8 @@ A:if you're using github to host your package there's no need to submit one, cau
 Q:what is a bm package?
 
 A: It's a custom type of package, you can use those to personalize the bee starting splash screen, or for modify some assets in the game locally. (Ex. portal gun skins)
+
+Q: why this app exists?
+
+A: Becaise two reasons: 1) i wanted to make it 2) manage packages is sometimes a pain
 
