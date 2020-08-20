@@ -17,10 +17,10 @@ there's a list of coroutines that BM calls on a plugin and that you may implemen
 
 |methods|
 |-------|
-|[load]|
-|[unload]|
-|[reload]|
-|[getEventHandler]|
+|[[load]]|
+|[[unload]]|
+|[[reload]]|
+|[[getEventHandler]]|
 
 
 #### load
