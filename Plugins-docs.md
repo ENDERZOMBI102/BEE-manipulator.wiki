@@ -17,10 +17,10 @@ there's a list of coroutines that BM calls on a plugin and that you may implemen
 
 |methods|
 |-------|
-|[[load]]|
-|[[unload]]|
-|[[reload]]|
-|[[getEventHandler]]|
+|[load](https://github.com/ENDERZOMBI102/BEE-manipulator/wiki/Plugins-docs#load)|
+|[unload](https://github.com/ENDERZOMBI102/BEE-manipulator/wiki/Plugins-docs#unload)|
+|[reload](https://github.com/ENDERZOMBI102/BEE-manipulator/wiki/Plugins-docs#reload)|
+|[getEventHandler](https://github.com/ENDERZOMBI102/BEE-manipulator/wiki/Plugins-docs#getEventHandler)|
 
 
 #### load
@@ -47,18 +47,7 @@ Called before load(), used to get the eventHandler.
 async def geteventHandler():pass
 ```
 
-pluginsystem object and classes
--
-
-##### `eventHandler.on(event, callback)`
-registers CALLBACK on the EVENT listener<br>
-when EVENT is triggered CALLBACK will be executed
-callbacks should implement the same parameter names that the event will give
-
-<br>
-
-##### `eventhandler.send(event, **kwargs)`
-triggers EVENT with the given kw args, it may not have kw args
+[[eventHandler]]
 
 <br>
 
