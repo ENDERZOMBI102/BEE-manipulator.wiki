@@ -1,5 +1,14 @@
-BEE Manipulator plugin documentation
--
+In this page you may find plugin documentation and examples
+
+| docs |
+| ------- |
+|[[eventHandler]]|
+|
+
+
+
+
+TODO: finish this page
 
 this is how a basic plugin looks:
 
@@ -47,7 +56,7 @@ Called before load(), used to get the eventHandler.
 async def geteventHandler():pass
 ```
 
-[[eventHandler]]
+
 
 <br>
 
