@@ -1,11 +1,25 @@
-Developers and Contributors
--
-Main developer: ENDERZOMBI102
+**somebody's missing?** *no need to ask, you can directly edit this page and add the missing contributors!*
 
-Testers: ENDERZOMBI102, Flash4433, Fennecai
+This is a list of all the people who have helped with the making of BEE Manipulator
 
-ucpDatabase creator: ENDERZOMBI102
+## Application Developers
+These are people who developed BEE Manipulator.
 
-features: END... you already know that...
+| Name | Description |
+| ---- | ---- |
+| [ENDERZOMBI102](https://github.com/ENDERZOMBI102) | Main developer. |
 
-inconscius code helper: TeamSpen210
+
+## Contributors
+These are people who helped developing or made resources for BEE Manipulator.
+
+| Name | Description |
+| ---- | ---- |
+| [Baguettery](https://github.com/koerismo) | Made the BM icon |
+
+### Translators
+These are people who helped translating BEE Manipulator to other languages.
+
+| Name | Description |
+| ---- | ----------- |
+| n/d | n/d |
