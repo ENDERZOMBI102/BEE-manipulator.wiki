@@ -1,4 +1,4 @@
-**Note** *this tutorial assume that you know at least the basics of python and a bit of async programming, its not a pyfhon tutorial.*<br>
+**Note** *this tutorial assume that you know at least the basics of python and a bit of async programming, its not a python tutorial.*<br>
 In this tutorial i'll cover how to make a basic BM plugin that logs `hello, bee!` to the log window on load and `bye,bee!` on unload.
 
 so here's the finished plugin:
