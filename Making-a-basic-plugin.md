@@ -25,8 +25,8 @@ the @Plugin decorator has some parameters, lets see them;<br>
 - getLogger is a bit special, as its not a needed parameter, its optional, by default its set to `False`, it creates a logger object that we can use for logging, the logger object is saved under `self.logger`<br>
 
 the class MyPlugin has two async methods, `load` and `unload`, lets check `load` first;<br>
-the coroutine (an async function)  `load` is called after the plugin object has been created, itshoukd be used to safely start the plugin.<br>
-`unload` onthe other hand, instead of being called on plugin load is called un plugin _un_load, so, for example, when BM is exited, it should be used to save data and do finalizations.
+the coroutine `load` is called after the plugin object has been created, it should be used to start the plugin.<br>
+`unload` on the other hand, instead of being called on plugin load is called un plugin _un_load, so, for example, when BM is exited or the plugin is being reloaded, it should be used to save data and do finalizations.
 
 there's two more methods that BM calls, or at least try to, as they're not really needed, and those are:
 
