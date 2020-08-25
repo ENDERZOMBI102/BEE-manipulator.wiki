@@ -26,7 +26,7 @@ the @Plugin decorator has some parameters, lets see them;<br>
 
 the class MyPlugin has two async methods, `load` and `unload`, lets check `load` first;<br>
 the coroutine `load` is called after the plugin object has been created, it should be used to start the plugin.<br>
-`unload` on the other hand, instead of being called on plugin load is called un plugin _un_load, so, for example, when BM is exited or the plugin is being reloaded, it should be used to save data and do finalizations.
+`unload` on the other hand, instead of being called on plugin load is called un plugin _un_ load, so, for example, when BM is exited or the plugin is being reloaded, it should be used to save data and do finalizations.
 
 there's two more methods that BM calls, or at least try to, as they're not really needed, and those are:
 
@@ -35,4 +35,4 @@ there's two more methods that BM calls, or at least try to, as they're not reall
 
 
 reload its called before a plugin is reloaded from disk, before unload is called.<br>
-getEventHandler is called with a parameter, an eventHandler class object,it is shared for all plugins, its used to trigger and respond to events that BM has or th<t plugins may create.
+getEventHandler is called with a parameter, an [[eventHandler]] class object,it is shared for all plugins, its used to trigger and respond to events that BM has or that plugins may create.
