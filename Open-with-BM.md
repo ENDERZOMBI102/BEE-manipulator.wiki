@@ -4,10 +4,10 @@
 this feature may be used to create _badges_ or _links_ that can start BM and send some data to it (ex. send a package id to view).
 
 ## implementation
-the implementation is splitted in two parts:
+the implementation is splitted in three parts:
 1) register urlhandler.exe as url handler for the `bm://` proctocol
-1) an external application that recives the URL for the view to open and starts BM.
-2) a socket server inside BM (on port 20306) that recive the url from the external application and make BM react to it.
+2) an external application that recives the URL for the view to open and starts BM.
+3) a socket server inside BM (on port 20306) that recive the url from the external application and make BM react to it.
 
 ## API
 
