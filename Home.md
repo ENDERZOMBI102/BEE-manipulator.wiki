@@ -10,3 +10,4 @@ Application Parameters
 | --dev     | start BM in development mode, the log window is set to debug |
 | --lang LANG | force BM to start with lang LANG |
 | --time | check how much time BM takes to start up |
+| --port PORT | force the IPC server to operate on PORT |
