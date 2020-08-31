@@ -18,5 +18,5 @@ the implementation is splitted in three parts:
 `bm://openview/mod/{id}`
 
 #### open plugin view
-`bm://openview/plugin/{id}
+`bm://openview/plugin/{id}`
 
