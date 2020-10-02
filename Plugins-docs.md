@@ -2,7 +2,7 @@ In this page you may find plugin documentation and examples
 
 Documentation
 -
-[[eventHandler]]
+[[events]]
 
 
 
