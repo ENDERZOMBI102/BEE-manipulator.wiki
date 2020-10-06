@@ -17,11 +17,11 @@ called on: when this event is triggered
 
 List of events present in BEE Manipulator
 -
-#### RegisterMenus
+#### RegisterEvent
 
-  - MenuBar: a wx.MenuBar object that is pointing to the main BM menu bar
+  - RegisterHandler: a pluginSystem.Registerhandler object that can be used to register things
 
-called on: menu bar finished costructing
+called on: main winodow finished costructing
 
 
 #### LogWindow
@@ -30,4 +30,8 @@ called on: menu bar finished costructing
 
 called on: log window finished costructing
 
-#### 
+#### UnregisterMenu
+
+  - menu: a string with the title of the menu to unregister
+
+called on: called eventually by plugins
