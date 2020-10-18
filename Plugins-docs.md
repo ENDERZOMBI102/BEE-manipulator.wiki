@@ -2,7 +2,8 @@ In this page you may find plugin documentation and examples
 
 Documentation
 -
-[[events]]
+[[events]]<br>
+[[inter process comunication]]
 
 
 
