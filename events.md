@@ -19,9 +19,9 @@ List of events present in BEE Manipulator
 -
 #### RegisterEvent
 
-  - RegisterHandler: a pluginSystem.Registerhandler object that can be used to register things
+  - RegisterHandler: a pluginSystem.RegisterHandler object that can be used to register things
 
-called on: main winodow finished costructing
+called on: main window finished costructing
 
 
 #### LogWindow
@@ -34,4 +34,18 @@ called on: log window finished costructing
 
   - menu: a string with the title of the menu to unregister
 
-called on: called eventually by plugins
+called on: called eventually by plugins to unregister menus
+
+#### DownloadStarted
+
+  - url: the url of the file that will be downloaded
+  - downloadId: the download id of this download
+
+called on: download and thread started
+
+#### DownloadCompleted
+
+  - url: the url of the file that has been downloaded
+  - downloadId: the download id of this download
+
+called on: download finished and about to end thread
