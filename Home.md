@@ -11,3 +11,4 @@ Application Parameters
 | --lang LANG | force BM to start with lang LANG |
 | --time | check how much time BM takes to start up |
 | --port PORT | force the IPC server to operate on PORT |
+| --flags FLAGS | sets the [[flags]] for this BM session |
