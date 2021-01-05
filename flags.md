@@ -12,3 +12,4 @@ To give BEE Manipulator flags you use the command line, using the `--flags` para
 | printDownloadProgress | bool | outputs download progress to console (stdout) |
 | sayHelloWhenLoaded | bool | logs "Hello Portal world!" when finished loading the UI |
 | continueLoggingOnUncaughtException | bool | doesn't shutdown the logger when a non-baseexception exception isn't caught |
+| logConfigActions | bool | logs what config sections is currently being saved/loaded |
