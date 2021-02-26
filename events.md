@@ -19,7 +19,7 @@ List of events present in BEE Manipulator
 -
 #### RegisterEvent
 
-  - RegisterHandler: a pluginSystem.RegisterHandler object that can be used to register things
+  - handler: a pluginSystem.RegisterHandler object that can be used to register things
 
 called on: main window finished costructing
 
