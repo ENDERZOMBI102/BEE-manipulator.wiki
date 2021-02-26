@@ -5,8 +5,9 @@ so here's the finished plugin:
 
 ```python
 from pluginSystem import Plugin, getLogger
+from semver import VersionInfo
 
-@Plugin(pluginid='myplugin', name='MyPlugin', version='0')
+@Plugin(pluginid='myplugin', name='MyPlugin', version=VersionInfo.parse('1.0.0') )
 class MyPlugin(PluginBase):
 
     logger = getLogger()
